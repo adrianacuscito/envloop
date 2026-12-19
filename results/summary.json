@@ -1,0 +1,205 @@
+{
+  "validator": {
+    "specs": 400,
+    "injected_by_type": {
+      "reward_hack": {
+        "injected": 31,
+        "caught": 31
+      },
+      "schema": {
+        "injected": 44,
+        "caught": 44
+      },
+      "step_reward": {
+        "injected": 32,
+        "caught": 32
+      },
+      "trivial": {
+        "injected": 26,
+        "caught": 26
+      },
+      "unsolvable": {
+        "injected": 34,
+        "caught": 34
+      }
+    },
+    "injected_caught_rate": 1.0,
+    "clean_specs": 233,
+    "clean_accepted": 183,
+    "clean_rejected_real_issue": {
+      "unsolvable": 50
+    }
+  },
+  "training": {
+    "raw": {
+      "envs_requested": 120,
+      "envs_trained": 120,
+      "policies_reaching_goal": 0.633,
+      "training_episodes_on_broken_envs": 22800,
+      "share_of_training_wasted": 0.475,
+      "generator_calls": 120,
+      "goal_rate_by_env_type": {
+        "no_injected_defect": 0.9,
+        "reward_hack": 0.0,
+        "schema": 0.0,
+        "step_reward": 0.0,
+        "trivial": 1.0,
+        "unsolvable": 0.0
+      }
+    },
+    "validated": {
+      "envs_requested": 120,
+      "envs_trained": 108,
+      "policies_reaching_goal": 0.991,
+      "training_episodes_on_broken_envs": 0,
+      "share_of_training_wasted": 0.0,
+      "generator_calls": 223,
+      "goal_rate_by_env_type": {
+        "no_injected_defect": 0.991
+      }
+    }
+  },
+  "curriculum": [
+    {
+      "round": 0,
+      "difficulty": 1,
+      "solve_rate": 1.0,
+      "accepted": 6,
+      "generator_calls": 7
+    },
+    {
+      "round": 1,
+      "difficulty": 2,
+      "solve_rate": 1.0,
+      "accepted": 6,
+      "generator_calls": 8
+    },
+    {
+      "round": 2,
+      "difficulty": 3,
+      "solve_rate": 1.0,
+      "accepted": 5,
+      "generator_calls": 13
+    },
+    {
+      "round": 3,
+      "difficulty": 4,
+      "solve_rate": 1.0,
+      "accepted": 6,
+      "generator_calls": 11
+    },
+    {
+      "round": 4,
+      "difficulty": 5,
+      "solve_rate": 1.0,
+      "accepted": 4,
+      "generator_calls": 14
+    },
+    {
+      "round": 5,
+      "difficulty": 6,
+      "solve_rate": 0.4,
+      "accepted": 5,
+      "generator_calls": 15
+    },
+    {
+      "round": 6,
+      "difficulty": 6,
+      "solve_rate": 1.0,
+      "accepted": 6,
+      "generator_calls": 17
+    },
+    {
+      "round": 7,
+      "difficulty": 7,
+      "solve_rate": 1.0,
+      "accepted": 4,
+      "generator_calls": 20
+    },
+    {
+      "round": 8,
+      "difficulty": 8,
+      "solve_rate": 0.3333333333333333,
+      "accepted": 3,
+      "generator_calls": 16
+    },
+    {
+      "round": 9,
+      "difficulty": 8,
+      "solve_rate": 0.6666666666666666,
+      "accepted": 3,
+      "generator_calls": 17
+    },
+    {
+      "round": 10,
+      "difficulty": 8,
+      "solve_rate": 0.6666666666666666,
+      "accepted": 3,
+      "generator_calls": 19
+    },
+    {
+      "round": 11,
+      "difficulty": 8,
+      "solve_rate": 1.0,
+      "accepted": 1,
+      "generator_calls": 21
+    },
+    {
+      "round": 12,
+      "difficulty": 9,
+      "solve_rate": 1.0,
+      "accepted": 2,
+      "generator_calls": 19
+    },
+    {
+      "round": 13,
+      "difficulty": 10,
+      "solve_rate": 0.3333333333333333,
+      "accepted": 3,
+      "generator_calls": 19
+    },
+    {
+      "round": 14,
+      "difficulty": 10,
+      "solve_rate": 0.25,
+      "accepted": 4,
+      "generator_calls": 14
+    },
+    {
+      "round": 15,
+      "difficulty": 10,
+      "solve_rate": 0.0,
+      "accepted": 4,
+      "generator_calls": 15
+    },
+    {
+      "round": 16,
+      "difficulty": 10,
+      "solve_rate": 0.3333333333333333,
+      "accepted": 3,
+      "generator_calls": 17
+    },
+    {
+      "round": 17,
+      "difficulty": 10,
+      "solve_rate": 0.0,
+      "accepted": 4,
+      "generator_calls": 17
+    },
+    {
+      "round": 18,
+      "difficulty": 10,
+      "solve_rate": 0.6666666666666666,
+      "accepted": 3,
+      "generator_calls": 15
+    },
+    {
+      "round": 19,
+      "difficulty": 10,
+      "solve_rate": 0.3333333333333333,
+      "accepted": 3,
+      "generator_calls": 19
+    }
+  ],
+  "runtime_seconds": 39.2
+}
