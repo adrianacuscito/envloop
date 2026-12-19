@@ -95,8 +95,14 @@ def optimal_policy_check(spec: EnvSpec, gamma: float = 0.99, iters: int = 400):
 def validate(spec: EnvSpec, min_path: int = 3) -> Report:
     n, issues = spec.size, []
     cells = [spec.start, spec.goal, *spec.walls, *spec.lava, *[b.cell for b in spec.bonuses]]
-    if n < 3 or any(not _in_bounds(c, n) for c in cells):
-        return Report(False, ["schema: cell out of bounds or grid too small"])
+    if n < 3:
+        return Report(False, [f"schema: grid size {n} is too small (minimum 3)"])
+    outside = [tuple(c) for c in cells if not _in_bounds(c, n)]
+    if outside:
+        shown = ", ".join(f"[{r}, {c}]" for r, c in outside[:6])
+        more = f" and {len(outside) - 6} more" if len(outside) > 6 else ""
+        return Report(False, [f"schema: cells outside the {n} x {n} grid (rows and columns must be 0 to {n - 1}): "
+                              f"{shown}{more}"])
     blocked = set(map(tuple, spec.walls)) | set(map(tuple, spec.lava))
     if tuple(spec.start) in blocked or tuple(spec.goal) in blocked or tuple(spec.start) == tuple(spec.goal):
         return Report(False, ["schema: start/goal on a wall, lava or each other"])

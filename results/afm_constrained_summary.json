@@ -1,0 +1,65 @@
+{
+  "generator": "Apple on-device foundation model (Foundation Models SDK for Python)",
+  "mode": "constrained: bounds in the decoding grammar",
+  "environments_requested": 30,
+  "first_try_valid_rate": 0.567,
+  "first_try_issue_breakdown": {
+    "ok": 17,
+    "schema": 12,
+    "unsolvable": 1
+  },
+  "all_issues_seen": {
+    "schema": 36,
+    "unsolvable": 2
+  },
+  "generation_errors": {},
+  "generation_error_samples": [],
+  "accepted_after_repair": 25,
+  "accepted_rate_after_repair": 0.833,
+  "model_calls": 63,
+  "calls_per_accepted_env": 2.52,
+  "trained_policies_reaching_goal": 0.88,
+  "per_level": [
+    {
+      "difficulty": 1,
+      "requested": 6,
+      "first_try_ok": 5,
+      "accepted": 6,
+      "attempts": 7,
+      "policies_reaching_goal": 6
+    },
+    {
+      "difficulty": 2,
+      "requested": 6,
+      "first_try_ok": 6,
+      "accepted": 6,
+      "attempts": 6,
+      "policies_reaching_goal": 6
+    },
+    {
+      "difficulty": 3,
+      "requested": 6,
+      "first_try_ok": 6,
+      "accepted": 6,
+      "attempts": 6,
+      "policies_reaching_goal": 6
+    },
+    {
+      "difficulty": 4,
+      "requested": 6,
+      "first_try_ok": 0,
+      "accepted": 3,
+      "attempts": 23,
+      "policies_reaching_goal": 3
+    },
+    {
+      "difficulty": 5,
+      "requested": 6,
+      "first_try_ok": 0,
+      "accepted": 4,
+      "attempts": 21,
+      "policies_reaching_goal": 1
+    }
+  ],
+  "runtime_minutes": 20.2
+}
